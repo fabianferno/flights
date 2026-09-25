@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-17T12:18:18+05:30",
+  "generatedAt": "2026-09-25T19:58:55+09:00",
   "source": "personal Gmail (fabianferno@gmail.com)",
   "passenger": "Fabian Ferno",
   "flights": [
@@ -1530,12 +1530,12 @@
       "arrivalDateTime": "2026-09-18T08:50:00+09:00",
       "passengerName": "Fabian Ferno",
       "cabinClass": "Economy (Saver)",
-      "status": "confirmed",
+      "status": "flown",
       "ticketSource": "personal",
       "gmailThreadId": "19ff14df8007dadb",
-      "gmailMessageId": "19ff14df8007dadb",
-      "subject": "Booking 828909939: Your booking is confirmed, Fabian",
-      "notes": "Boarding pass email Sep 17; Attachment: E-ticket_passenger_ODI4OTA5OTM5.pdf"
+      "gmailMessageId": "1a0ad3409f7559c4",
+      "subject": "Booking 828909939: Fabian, boarding pass for Tokyo → Akita is ready",
+      "notes": "Kiwi/ANA HND→AXT; boarding pass email Sep 17 (msg 1a0ad3409f7559c4); Kiwi post-trip feedback Sep 18 confirms flown; Attachment: E-ticket_passenger_ODI4OTA5OTM5.pdf"
     },
     {
       "airline": {
@@ -1556,12 +1556,12 @@
       "arrivalDateTime": "2026-09-20T21:05:00+09:00",
       "passengerName": "Fabian Ferno",
       "cabinClass": "Economy",
-      "status": "confirmed",
+      "status": "flown",
       "ticketSource": "personal",
       "gmailThreadId": "1a06bf36253c6fa1",
-      "gmailMessageId": "1a06bf36253c6fa1",
-      "subject": "Flight Booking Confirmed:  Akita City - Tokyo, Tokyo - Osaka",
-      "notes": "Trip.com 1365645188558581; operated by ANA Wings; ticket 205-2104057941; Attachments: E-itinerary.pdf, E-receipt.pdf"
+      "gmailMessageId": "1a0bd99f91298589",
+      "subject": "Your flight departs soon - track flight status",
+      "notes": "Trip.com 1365645188558581; PNR DXWOF2; operated by ANA Wings; ticket 205-2104057941; Trip.com depart-soon Sep 20 (19:55 local); airline offered schedule change to 20:20→21:30 via Trip.com (thread 1a0be1cce9e026f2) — no acceptance confirmation found, kept booked times; Attachments: E-itinerary.pdf, E-receipt.pdf"
     },
     {
       "airline": {
@@ -1582,12 +1582,12 @@
       "arrivalDateTime": "2026-09-21T07:50:00+09:00",
       "passengerName": "Fabian Ferno",
       "cabinClass": "Economy",
-      "status": "confirmed",
+      "status": "flown",
       "ticketSource": "personal",
       "gmailThreadId": "1a06bf36253c6fa1",
-      "gmailMessageId": "1a06bf36253c6fa1",
-      "subject": "Flight Booking Confirmed:  Akita City - Tokyo, Tokyo - Osaka",
-      "notes": "9h35m layover HND; collect & re-check baggage"
+      "gmailMessageId": "1a0bfe88f4d7b2dc",
+      "subject": "Your flight departs soon - track flight status",
+      "notes": "9h35m layover HND; collect & re-check baggage; Trip.com depart-soon Sep 20 evening confirms NH411 HND→UKB 06:40 on Sep 21 still on schedule"
     },
     {
       "airline": {
@@ -1667,10 +1667,10 @@
       "latest": "2026-10-01"
     },
     "byStatus": {
-      "flown": 48,
+      "flown": 51,
       "cancelled": 10,
-      "confirmed": 5
+      "confirmed": 2
     }
   },
-  "coverageNotes": "Built from personal Gmail (fabianferno@gmail.com) only; mail not mutated. Searched eticket/airline/OTA/PNR queries with pagination until exhausted for primary queries. Air India web etickets (8JRFSC, U3AKBI) are PDF-only in body—segment times for AI538/AI2454 come from calendar/boarding notifications. Some connecting times for Kiwi 694194248 (UX1094 dep, EY102 dep, EY342 dep) inferred from duration+arrival. Cleartrip H25810 airline PNR not clearly present in plaintext. AI148/AI2525 PNR unknown from operational emails. London SIU4ZY marked cancelled per MMT cancelled-invoice. IndiGo E9FBRD outbound cancelled; return treated cancelled. SriLankan Cleartrip 9XWFZG fully cancelled/refunded. Ignored Maharaja Club marketing, FlixBus, NueGo bus, rail e-tickets, fake ABC12345 test emails, Leo Franklin John companion ticket as separate passenger. Work Gmail not systematically searched—personal coverage looked complete for major trips; may miss employer-only bookings. PDF attachment contents not OCR'd; filenames noted in notes."
+  "coverageNotes": "Updated 2026-09-25 (Asia/Tokyo) from personal Gmail only; mail not mutated (search_threads/get_thread/get_message read-only). Re-ran category:updates ticket queries newer_than:1y, airline/OTA sender query newer_than:2y, and after:2026/09/16 flight/boarding/eticket/PNR sweep. No NEW flight segments since prior snapshot (2026-09-17T12:18:18+05:30, 63 segments). Status refresh: NH401/NH410/NH411 confirmed→flown (Japan domestic Sep 18–21) based on departure time + Kiwi boarding/feedback and Trip.com depart-soon/schedule-change mail. NH410: Trip.com offered 20:20→21:30 change; no acceptance mail found — booked 19:55→21:05 kept. Skipped Omio Shinkansen Kyoto–Tokyo (rail), GetYourGuide activities, Airbnb, Maharaja Club marketing. MH89/MH180 NRT–KUL–MAA Oct 1 remain confirmed. PDF attachment contents still not OCR'd; filenames noted in notes. Work Gmail not searched."
 }
