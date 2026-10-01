@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-25T19:58:55+09:00",
+  "generatedAt": "2026-10-01T13:48:03+09:00",
   "source": "personal Gmail (fabianferno@gmail.com)",
   "passenger": "Fabian Ferno",
   "flights": [
@@ -1605,15 +1605,15 @@
         "city": "Kuala Lumpur"
       },
       "departureDateTime": "2026-10-01T10:05:00+09:00",
-      "arrivalDateTime": "2026-10-01T17:45:00+08:00",
+      "arrivalDateTime": "2026-10-01T16:45:00+08:00",
       "passengerName": "Fabian Ferno",
       "cabinClass": "Economy (Standard)",
-      "status": "confirmed",
+      "status": "flown",
       "ticketSource": "personal",
       "gmailThreadId": "19f536869dacd8f1",
       "gmailMessageId": "19f536869dacd8f1",
       "subject": "Ticket for Chennai - Tokyo return flight -- Trip ID 260712148566",
-      "notes": "Seat 29A; return"
+      "notes": "Seat 29A; return; Status→flown Oct 1: MH check-in open (DBC3XV, class O, arr 16:45 MYT); boarding Gate 74 (flightinfo@yourbooking); MH Connect wifi purchase onboard (noreply@panasonic.aero 03:17 UTC). Arrival corrected 17:45→16:45 from MH check-in mail."
     },
     {
       "airline": {
@@ -1667,10 +1667,10 @@
       "latest": "2026-10-01"
     },
     "byStatus": {
-      "flown": 51,
+      "flown": 52,
       "cancelled": 10,
-      "confirmed": 2
+      "confirmed": 1
     }
   },
-  "coverageNotes": "Updated 2026-09-25 (Asia/Tokyo) from personal Gmail only; mail not mutated (search_threads/get_thread/get_message read-only). Re-ran category:updates ticket queries newer_than:1y, airline/OTA sender query newer_than:2y, and after:2026/09/16 flight/boarding/eticket/PNR sweep. No NEW flight segments since prior snapshot (2026-09-17T12:18:18+05:30, 63 segments). Status refresh: NH401/NH410/NH411 confirmed→flown (Japan domestic Sep 18–21) based on departure time + Kiwi boarding/feedback and Trip.com depart-soon/schedule-change mail. NH410: Trip.com offered 20:20→21:30 change; no acceptance mail found — booked 19:55→21:05 kept. Skipped Omio Shinkansen Kyoto–Tokyo (rail), GetYourGuide activities, Airbnb, Maharaja Club marketing. MH89/MH180 NRT–KUL–MAA Oct 1 remain confirmed. PDF attachment contents still not OCR'd; filenames noted in notes. Work Gmail not searched."
+  "coverageNotes": "Updated 2026-10-01T13:48:03+09:00 (Asia/Tokyo) from personal Gmail only; mail not mutated (search_threads/get_thread/get_message read-only). Sweep after:2026/09/25 for eticket/boarding/PNR/check-in, category:updates|reservations, airline/OTA senders (MH, Trip.com, panasonic.aero, Cleartrip, etc.); excluded maharajaclub@flyai / no-reply@flyai marketing. No NEW flight segments since prior snapshot (2026-09-25T19:58:55+09:00, 63 segments). Status refresh: MH89 NRT→KUL confirmed→flown (boarding Gate 74; MH Connect wifi onboard 03:17 UTC / 12:17 JST; departure 10:05 JST past). MH89 arrivalDateTime corrected 17:45→16:45+08:00 from Malaysia Airlines check-in open mail (DBC3XV, class O). MH180 KUL→MAA Oct 1 21:30 MYT remains confirmed (not yet departed as of this refresh). Skipped: Trip.com newsletters, GetYourGuide/Airbnb/Booking.com lodging, ETHGlobal event ticket, Shinkansen Wi-Fi, OneCard/marketing, Omio rail (prior). PDF attachments still not OCR'd. Work Gmail not searched."
 }
