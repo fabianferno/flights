@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-01T13:48:03+09:00",
+  "generatedAt": "2026-11-01T10:20:00+05:30",
   "source": "personal Gmail (fabianferno@gmail.com)",
   "passenger": "Fabian Ferno",
   "flights": [
@@ -1634,12 +1634,12 @@
       "arrivalDateTime": "2026-10-02T01:20:00+05:30",
       "passengerName": "Fabian Ferno",
       "cabinClass": "Economy (Standard)",
-      "status": "confirmed",
+      "status": "flown",
       "ticketSource": "personal",
       "gmailThreadId": "19f536869dacd8f1",
       "gmailMessageId": "19f536869dacd8f1",
       "subject": "Ticket for Chennai - Tokyo return flight -- Trip ID 260712148566",
-      "notes": "Arrival approx from 3h50m; Attachment: Cleartrip Flight E-Ticket.pdf"
+      "notes": "Arrival approx from 3h50m; Attachment: Cleartrip Flight E-Ticket.pdf; Status→flown (Nov 1 refresh): gate change to G6 then boarding open at G6 (flightinfo@yourbooking Oct 1), MH post-flight survey for MH180 KUL→MAA (Oct 2/5/7), Cleartrip feedback for Tokyo→Chennai trip Oct 1."
     }
   ],
   "stats": {
@@ -1667,10 +1667,9 @@
       "latest": "2026-10-01"
     },
     "byStatus": {
-      "flown": 52,
-      "cancelled": 10,
-      "confirmed": 1
+      "flown": 53,
+      "cancelled": 10
     }
   },
-  "coverageNotes": "Updated 2026-10-01T13:48:03+09:00 (Asia/Tokyo) from personal Gmail only; mail not mutated (search_threads/get_thread/get_message read-only). Sweep after:2026/09/25 for eticket/boarding/PNR/check-in, category:updates|reservations, airline/OTA senders (MH, Trip.com, panasonic.aero, Cleartrip, etc.); excluded maharajaclub@flyai / no-reply@flyai marketing. No NEW flight segments since prior snapshot (2026-09-25T19:58:55+09:00, 63 segments). Status refresh: MH89 NRT→KUL confirmed→flown (boarding Gate 74; MH Connect wifi onboard 03:17 UTC / 12:17 JST; departure 10:05 JST past). MH89 arrivalDateTime corrected 17:45→16:45+08:00 from Malaysia Airlines check-in open mail (DBC3XV, class O). MH180 KUL→MAA Oct 1 21:30 MYT remains confirmed (not yet departed as of this refresh). Skipped: Trip.com newsletters, GetYourGuide/Airbnb/Booking.com lodging, ETHGlobal event ticket, Shinkansen Wi-Fi, OneCard/marketing, Omio rail (prior). PDF attachments still not OCR'd. Work Gmail not searched."
+  "coverageNotes": "Updated 2026-11-01T10:20+05:30 (Asia/Kolkata) from personal Gmail only; mail not mutated (read-only search). Sweep after:2026/09/30 for eticket/boarding/PNR/check-in and airline/OTA senders; excluded Maharaja Club / flyai marketing. No NEW flight segments since prior snapshot (2026-10-01, 63 segments). Status refresh: MH180 KUL→MAA Oct 1 confirmed→flown (boarding at Gate G6; Malaysia Airlines post-flight surveys). October travel was by bus only (redBus Chennai→Bengaluru Oct 10, Bengaluru→Chennai Oct 17), not recorded as flights. Skyscanner price alert for Chennai→Astana (Oct 31) is a watch, not a booking. Skipped: Trip.com/MakeMyTrip/Etihad Guest newsletters, Airbnb lodging, Air India sign-in alert. PDF attachments still not OCR'd. Work Gmail not searched."
 }
