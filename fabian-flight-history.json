@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-01T10:20:00+05:30",
+  "generatedAt": "2026-12-01T09:30:00+05:00",
   "source": "personal Gmail (fabianferno@gmail.com)",
   "passenger": "Fabian Ferno",
   "flights": [
@@ -1640,15 +1640,199 @@
       "gmailMessageId": "19f536869dacd8f1",
       "subject": "Ticket for Chennai - Tokyo return flight -- Trip ID 260712148566",
       "notes": "Arrival approx from 3h50m; Attachment: Cleartrip Flight E-Ticket.pdf; Status→flown (Nov 1 refresh): gate change to G6 then boarding open at G6 (flightinfo@yourbooking Oct 1), MH post-flight survey for MH180 KUL→MAA (Oct 2/5/7), Cleartrip feedback for Tokyo→Chennai trip Oct 1."
+    },
+    {
+      "airline": {
+        "name": "IndiGo",
+        "iata": "6E"
+      },
+      "flightNumber": "6E2507",
+      "bookingReference": "HBMCYZ",
+      "departureAirport": {
+        "iata": "MAA",
+        "city": "Chennai"
+      },
+      "arrivalAirport": {
+        "iata": "PNQ",
+        "city": "Pune"
+      },
+      "departureDateTime": "2026-11-29T22:00:00+05:30",
+      "arrivalDateTime": "2026-11-29T23:35:00+05:30",
+      "passengerName": "Fabian Ferno",
+      "cabinClass": "Economy (Saver)",
+      "status": "flown",
+      "ticketSource": "personal",
+      "gmailThreadId": "1a1accca485209a8",
+      "gmailMessageId": "1a1accca485209a8",
+      "subject": "E-Ticket for Your Flight Booking ID: NN2AOHTM96851635175",
+      "notes": "MakeMyTrip booking NN2AOHTM96851635175 (booked 5 Nov 2026, Chennai-Almaty, Rs 29,525). Originally 22:40-00:20; rescheduled by IndiGo to 22:00-23:35 (notices Nov 10/15/26/28). Boarding pass issued Nov 29 (MAA T1)."
+    },
+    {
+      "airline": {
+        "name": "IndiGo",
+        "iata": "6E"
+      },
+      "flightNumber": "6E2418",
+      "bookingReference": "HBMCYZ",
+      "departureAirport": {
+        "iata": "PNQ",
+        "city": "Pune"
+      },
+      "arrivalAirport": {
+        "iata": "DEL",
+        "city": "New Delhi"
+      },
+      "departureDateTime": "2026-11-30T01:50:00+05:30",
+      "arrivalDateTime": "2026-11-30T03:55:00+05:30",
+      "passengerName": "Fabian Ferno",
+      "cabinClass": "Economy (Saver)",
+      "status": "flown",
+      "ticketSource": "personal",
+      "gmailThreadId": "1a1accca485209a8",
+      "gmailMessageId": "1a1accca485209a8",
+      "subject": "E-Ticket for Your Flight Booking ID: NN2AOHTM96851635175",
+      "notes": "MakeMyTrip booking NN2AOHTM96851635175 (booked 5 Nov 2026, Chennai-Almaty, Rs 29,525). Arrives DEL T2."
+    },
+    {
+      "airline": {
+        "name": "Air Astana",
+        "iata": "KC"
+      },
+      "flightNumber": "KC8238",
+      "bookingReference": "97A9Q3",
+      "departureAirport": {
+        "iata": "DEL",
+        "city": "New Delhi"
+      },
+      "arrivalAirport": {
+        "iata": "ALA",
+        "city": "Almaty"
+      },
+      "departureDateTime": "2026-11-30T08:10:00+05:30",
+      "arrivalDateTime": "2026-11-30T11:15:00+05:00",
+      "passengerName": "Fabian Ferno",
+      "cabinClass": "Economy Classic",
+      "status": "flown",
+      "ticketSource": "personal",
+      "gmailThreadId": "1a1accca485209a8",
+      "gmailMessageId": "1a1accca485209a8",
+      "subject": "E-Ticket for Your Flight Booking ID: NN2AOHTM96851635175",
+      "notes": "MakeMyTrip booking NN2AOHTM96851635175 (booked 5 Nov 2026, Chennai-Almaty, Rs 29,525). Seat 33K; ticket 4653979988383 (per Air Astana check-in mail); DEL T3. Boarding-open notice Nov 30; status flown inferred (Fabian arrived Almaty Nov 30)."
+    },
+    {
+      "airline": {
+        "name": "VietJet Qazaqstan",
+        "iata": "IQ"
+      },
+      "flightNumber": "IQ405",
+      "bookingReference": "Kiwi booking 872462569",
+      "departureAirport": {
+        "iata": "NQZ",
+        "city": "Astana"
+      },
+      "arrivalAirport": {
+        "iata": "BSZ",
+        "city": "Bishkek"
+      },
+      "departureDateTime": "2026-12-13T12:35:00+05:00",
+      "arrivalDateTime": "2026-12-13T15:40:00+06:00",
+      "passengerName": "Fabian Ferno",
+      "cabinClass": "Economy (Saver)",
+      "status": "scheduled",
+      "ticketSource": "personal",
+      "gmailThreadId": "1a2271b051f75cb2",
+      "gmailMessageId": "1a2271b051f75cb2",
+      "subject": "Booking 872462569: Your booking is confirmed, Fabian",
+      "notes": "Kiwi.com booking 872462569; cabin bag only; carrier PNR not captured."
+    },
+    {
+      "airline": {
+        "name": "Centrum Air",
+        "iata": "C6"
+      },
+      "flightNumber": "C6557",
+      "bookingReference": "NHQNFB",
+      "departureAirport": {
+        "iata": "TAS",
+        "city": "Tashkent"
+      },
+      "arrivalAirport": {
+        "iata": "DEL",
+        "city": "New Delhi"
+      },
+      "departureDateTime": "2027-01-14T07:45:00+05:00",
+      "arrivalDateTime": "2027-01-14T10:55:00+05:30",
+      "passengerName": "Fabian Ferno",
+      "cabinClass": "Economy (Regular)",
+      "status": "scheduled",
+      "ticketSource": "personal",
+      "gmailThreadId": "1a21be3455555069",
+      "gmailMessageId": "1a21be3455555069",
+      "subject": "E-Ticket for Your Flight Booking ID: NN2AOW7C49856992794",
+      "notes": "MakeMyTrip NN2AOW7C49856992794 (booked 27 Nov 2026, Rs 25,879); ticket 3990885851."
+    },
+    {
+      "airline": {
+        "name": "IndiGo",
+        "iata": "6E"
+      },
+      "flightNumber": "6E6212",
+      "bookingReference": "F78PFI",
+      "departureAirport": {
+        "iata": "DEL",
+        "city": "New Delhi"
+      },
+      "arrivalAirport": {
+        "iata": "HYD",
+        "city": "Hyderabad"
+      },
+      "departureDateTime": "2027-01-14T14:50:00+05:30",
+      "arrivalDateTime": "2027-01-14T17:05:00+05:30",
+      "passengerName": "Fabian Ferno",
+      "cabinClass": "Economy (Saver)",
+      "status": "scheduled",
+      "ticketSource": "personal",
+      "gmailThreadId": "1a21bec67bce09e1",
+      "gmailMessageId": "1a21bec67bce09e1",
+      "subject": "Your IndiGo Itinerary - F78PFI",
+      "notes": "DEL T1; self-transfer from C6557."
+    },
+    {
+      "airline": {
+        "name": "IndiGo",
+        "iata": "6E"
+      },
+      "flightNumber": "6E6486",
+      "bookingReference": "F78PFI",
+      "departureAirport": {
+        "iata": "HYD",
+        "city": "Hyderabad"
+      },
+      "arrivalAirport": {
+        "iata": "MAA",
+        "city": "Chennai"
+      },
+      "departureDateTime": "2027-01-14T19:10:00+05:30",
+      "arrivalDateTime": "2027-01-14T20:30:00+05:30",
+      "passengerName": "Fabian Ferno",
+      "cabinClass": "Economy (Saver)",
+      "status": "scheduled",
+      "ticketSource": "personal",
+      "gmailThreadId": "1a21bec67bce09e1",
+      "gmailMessageId": "1a21bec67bce09e1",
+      "subject": "Your IndiGo Itinerary - F78PFI",
+      "notes": "Arrives MAA T1."
     }
   ],
   "stats": {
-    "totalSegments": 63,
+    "totalSegments": 70,
     "airlines": [
+      "Air Astana",
       "Air Europa",
       "Air India",
       "Air India Express",
       "All Nippon Airways",
+      "Centrum Air",
       "Emirates",
       "Etihad Airways",
       "IndiGo",
@@ -1660,16 +1844,18 @@
       "SriLankan Airlines",
       "Thai AirAsia",
       "Thai Vietjet Air",
+      "VietJet Qazaqstan",
       "Vistara"
     ],
     "dateRange": {
       "earliest": "2023-08-05",
-      "latest": "2026-10-01"
+      "latest": "2027-01-14"
     },
     "byStatus": {
-      "flown": 53,
-      "cancelled": 10
+      "flown": 56,
+      "cancelled": 10,
+      "scheduled": 4
     }
   },
-  "coverageNotes": "Updated 2026-11-01T10:20+05:30 (Asia/Kolkata) from personal Gmail only; mail not mutated (read-only search). Sweep after:2026/09/30 for eticket/boarding/PNR/check-in and airline/OTA senders; excluded Maharaja Club / flyai marketing. No NEW flight segments since prior snapshot (2026-10-01, 63 segments). Status refresh: MH180 KUL→MAA Oct 1 confirmed→flown (boarding at Gate G6; Malaysia Airlines post-flight surveys). October travel was by bus only (redBus Chennai→Bengaluru Oct 10, Bengaluru→Chennai Oct 17), not recorded as flights. Skyscanner price alert for Chennai→Astana (Oct 31) is a watch, not a booking. Skipped: Trip.com/MakeMyTrip/Etihad Guest newsletters, Airbnb lodging, Air India sign-in alert. PDF attachments still not OCR'd. Work Gmail not searched."
+  "coverageNotes": "Updated 2026-12-01 (Asia/Almaty) from personal Gmail only; mail not mutated. Sweep after 2026-10-25 for eticket/boarding/PNR/itinerary from airlines and OTAs; excluded Maharaja Club/flyai marketing. Added 7 segments: MAA-PNQ-DEL-ALA trip Nov 29-30 (6E2507, 6E2418, KC8238; flown), upcoming NQZ-BSZ Dec 13 (IQ405, Kiwi) and TAS-DEL-HYD-MAA Jan 14 2027 (C6557, 6E6212, 6E6486), status 'scheduled'. Oct-Nov bus trips (redBus, 12Go) not recorded as flights. PDF attachments not OCR'd. Work Gmail not searched. Previous snapshot 2026-11-01 (63 segments)."
 }
